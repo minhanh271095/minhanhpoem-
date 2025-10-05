@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Zen on vườn tĩnh lặng</title>
-    <link>http://localhost:1313/tags/zen/</link>
+    <link>https://vuontinhlang.netlify.app/tags/zen/</link>
     <description>Recent content in Zen on vườn tĩnh lặng</description>
     <generator>Hugo -- 0.151.0</generator>
-    <language>vi</language>
+    <language>en-us</language>
     <lastBuildDate>Sun, 05 Oct 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/zen/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://vuontinhlang.netlify.app/tags/zen/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Anh chỉ sợ rồi trời sẽ mưa</title>
-      <link>http://localhost:1313/poems/anh-ch%E1%BB%89-s%E1%BB%A3-r%E1%BB%93i-tr%E1%BB%9Di-s%E1%BA%BD-m%C6%B0a/</link>
+      <link>https://vuontinhlang.netlify.app/poems/anh-ch%E1%BB%89-s%E1%BB%A3-r%E1%BB%93i-tr%E1%BB%9Di-s%E1%BA%BD-m%C6%B0a/</link>
       <pubDate>Sun, 05 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/poems/anh-ch%E1%BB%89-s%E1%BB%A3-r%E1%BB%93i-tr%E1%BB%9Di-s%E1%BA%BD-m%C6%B0a/</guid>
+      <guid>https://vuontinhlang.netlify.app/poems/anh-ch%E1%BB%89-s%E1%BB%A3-r%E1%BB%93i-tr%E1%BB%9Di-s%E1%BA%BD-m%C6%B0a/</guid>
       <description>&lt;p&gt;Anh chỉ sợ rồi trời sẽ mưa,&lt;br&gt;
 thương vườn cũ gãy cành và rụng trái,&lt;br&gt;
 áo em ướt để anh buồn khóc mãi&amp;hellip;&lt;/p&gt;</description>

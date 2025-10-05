@@ -1,7 +1,8 @@
-baseURL = "https://vuontinhlang.netlify.app/"   # sửa theo tên thật của bạn
-languageCode = "vi"
+baseURL = "https://vuontinhlang.netlify.app/"
+languageCode = "en-us"
 title = "vườn tĩnh lặng"
 theme = "PaperMod"
+
 [pagination]
   pageSize = 7
 
