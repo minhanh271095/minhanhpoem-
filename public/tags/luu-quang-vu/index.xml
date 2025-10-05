@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Luu Quang Vu on vườn tĩnh lặng</title>
+    <link>http://localhost:1313/tags/luu-quang-vu/</link>
+    <description>Recent content in Luu Quang Vu on vườn tĩnh lặng</description>
+    <generator>Hugo -- 0.151.0</generator>
+    <language>vi</language>
+    <lastBuildDate>Sun, 05 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/luu-quang-vu/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anh chỉ sợ rồi trời sẽ mưa</title>
+      <link>http://localhost:1313/poems/anh-chi-so-roi-troi-se-mua/</link>
+      <pubDate>Sun, 05 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/poems/anh-chi-so-roi-troi-se-mua/</guid>
+      <description>&lt;p&gt;Anh chỉ sợ rồi trời sẽ mưa,&lt;br&gt;
+thương vườn cũ gãy cành và rụng trái,&lt;br&gt;
+áo em ướt để anh buồn khóc mãi&amp;hellip;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

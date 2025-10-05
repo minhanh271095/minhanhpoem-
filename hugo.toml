@@ -1,0 +1,4 @@
+baseURL = "http://example.org/"
+languageCode = "vi"
+title = "vườn tĩnh lặng"
+theme = "PaperMod"
