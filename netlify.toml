@@ -1,12 +1,5 @@
-[build]
-  command = "hugo --gc --minify"
-  publish = "public"
+---
+title: "Giới thiệu"
+---
 
-[build.environment]
-  HUGO_VERSION = "0.151.0"
-  HUGO_ENABLEGITINFO = "true"
-
-# (nếu cần) Netlify đôi khi không tự fetch submodules,
-# ta thêm flag yêu cầu clone submodules qua git:
-[context.production.environment]
-  GIT_SUBMODULE_STRATEGY = "recursive"
+Mình là Minh Anh. Đây là vườn tĩnh lặng để viết nhật ký và lưu những bài thơ mình thích.

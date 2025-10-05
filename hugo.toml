@@ -1,4 +1,48 @@
-baseURL = "http://example.org/"
+baseURL = "https://vuontinhlang.netlify.app/"   # sửa theo tên thật của bạn
 languageCode = "vi"
 title = "vườn tĩnh lặng"
 theme = "PaperMod"
+[pagination]
+  pageSize = 7
+
+enableRobotsTXT = true
+
+[params]
+  defaultTheme = "dark"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  disableSpecial1stPost = true
+  description = "Nhật ký & thơ – chậm rãi như mưa rơi."
+
+  # Trang chủ kiểu 'profile' với 2 nút dẫn đến mục lục
+  [params.profileMode]
+    enabled = true
+    title = "vườn tĩnh lặng"
+    subtitle = "Nhật ký & thơ – chậm rãi như mưa rơi."
+    buttons = [
+      { name = "Nhật ký", url = "/diary/" },
+      { name = "Thơ",     url = "/poems/" },
+      { name = "Giới thiệu", url = "/about/" }
+    ]
+
+[permalinks]
+  diary = "/diary/:year/:month/:day/:slug/"
+  poems = "/poems/:slug/"
+
+[taxonomies]
+  tag = "tags"
+
+[menu]
+  [[menu.main]]
+    name = "Nhật ký"
+    url  = "/diary/"
+    weight = 1
+  [[menu.main]]
+    name = "Thơ"
+    url  = "/poems/"
+    weight = 2
+  [[menu.main]]
+    name = "Giới thiệu"
+    url  = "/about/"
+    weight = 3
